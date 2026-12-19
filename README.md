@@ -4,7 +4,6 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=19&duration=2800&pause=700&color=38BDF8&center=true&vCenter=true&width=900&lines=Quantum+Computing+%E2%80%94+VQE+%7C+QAOA+%7C+Quantum+Kernels;Financial+Modelling+%26+Risk+Analytics+%7C+ML+Forecasting;Cyber+Security+%7C+Threat+Detection+%7C+Penetration+Testing;Fortinet+NSE+4+%26+NSE+5+%7C+AWS+Certified+x2;B.Tech+CSE+Cyber+Security+%7C+SRM+IST+%7C+Class+of+2028)](https://github.com/Veeranjaneya45)
 
-![Followers](https://img.shields.io/github/followers/Veeranjaneya45?style=for-the-badge&color=38bdf8&labelColor=0b1020&label=FOLLOWERS)
 ![Open To](https://img.shields.io/badge/OPEN_TO-INTERNSHIPS_%26_RESEARCH-38bdf8?style=for-the-badge&labelColor=0b1020)
 ![Certified](https://img.shields.io/badge/CERTIFIED-FORTINET_%C2%B7_AWS-a78bfa?style=for-the-badge&labelColor=0b1020)
 ![Profile Views](https://komarev.com/ghpvc/?username=Veeranjaneya45&label=SYSTEM+ACCESSES&color=38bdf8&style=for-the-badge&labelColor=0b1020)
@@ -228,6 +227,10 @@ flowchart LR
 ---
 
 ## GitHub Stats
+
+<div align="center">
+<img src="https://streak-stats.demolab.com?user=Veeranjaneya45&theme=dark&hide_border=true&ring=38bdf8&fire=a78bfa&currStreakLabel=38bdf8&sideLabels=38bdf8&dates=888888&background=0b1020&stroke=38bdf8" width="70%"/>
+</div>
 
 <div align="center">
 <img src="https://github-readme-stats.vercel.app/api?username=Veeranjaneya45&show_icons=true&theme=dark&hide_border=true&bg_color=0b1020&icon_color=38bdf8&title_color=a78bfa&text_color=cccccc&count_private=true&include_all_commits=true" width="49%"/>
